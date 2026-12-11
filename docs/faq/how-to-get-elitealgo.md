@@ -10,7 +10,7 @@ Go to [elitesignals.com](https://elitesignals.com/#pricing).
 
 Select the Starter plan or the Advanced plan. Both plans include EliteAlgo. The Advanced plan also includes premium access to ChartLabs, and the expanded EliteAlgo toolkit.
 
-- Both plans are currently offered for just **$1 for the first 30 days**.
+- New members can start **Pro for $1** or **Ultimate for $10** for the first 7 days.
 - You can also opt for **Yearly Access**: Full access for a year, starting anytime.
 - You can also opt for **Lifetime Access**: Permanent access to EliteAlgo and the Elite Signals community, including all future updates, early feature previews, and beta testing opportunities.
 
